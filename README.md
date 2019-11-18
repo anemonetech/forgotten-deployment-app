@@ -1,3 +1,3 @@
 # Forgotten Deployment App
 
-Legacy status frontend retained during the platform migration.
+This service is archived. Production moved to the unified platform in November 2019.
